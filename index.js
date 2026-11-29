@@ -22,7 +22,7 @@ if (contactForm) {
     contactForm.addEventListener("submit", function(event) {
         event.preventDefault();
 
-        alert("Thank you! Your message has been received.");
+        alert("This demo contact form is not connected yet. No message was sent.");
 
         contactForm.reset();
     });
