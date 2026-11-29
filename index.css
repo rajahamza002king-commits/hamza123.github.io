@@ -482,3 +482,25 @@ body.light-mode #typingText {
     transform: translateY(-8px);
     box-shadow: 0 10px 25px rgba(0, 255, 255, 0.2);
 }
+/* Live Project Button */
+
+.project-card a {
+    display: inline-block;
+    margin: 12px 0;
+    padding: 10px 16px;
+    background: cyan;
+    color: #101827;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.project-card a:hover {
+    background: #7dd3fc;
+    transform: translateY(-3px);
+}
+
+body.light-mode .project-card a {
+    color: #101827;
+}
